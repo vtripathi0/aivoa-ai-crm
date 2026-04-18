@@ -34,3 +34,7 @@ npm run dev
 ## Notes
 - Uses tool-based AI logic (LangGraph concept)
 - Can be extended with PostgreSQL and real LLM
+
+## AI Agent (LangGraph Concept)
+The system uses a tool-based AI routing approach inspired by LangGraph,
+where user input is dynamically routed to specific tools.
